@@ -246,7 +246,7 @@
           $('p', done).textContent = 'Your email app has opened with your request written out. Press send and Lincoln will reply within one business day.';
           const alt = document.createElement('p');
           alt.className = 'qform__alt';
-          alt.innerHTML = `Email app didn't open? Email <a href="mailto:${CONFIG.quoteEmail}">${CONFIG.quoteEmail}</a> or call <a href="tel:+12695550142">(269) 555-0142</a>.`;
+          alt.innerHTML = `Email app didn't open? Email <a href="mailto:${CONFIG.quoteEmail}">${CONFIG.quoteEmail}</a> or call <a href="tel:+12692692699">(269) 269-2699</a>.`;
           done.appendChild(alt);
         }
         done.hidden = false;

@@ -8,7 +8,7 @@ Settings → Pages → Source: "Deploy from a branch" → `main` / `/ (root)`.
 The preview lives at https://gebsierra.github.io/modern-tiling/
 
 ## Before launch (checklist)
-- [ ] Real phone number (placeholder is `(269) 555-0142`, used in index.html — search `555-0142`)
+- [ ] Real phone number (placeholder is `(269) 269-2699`, used in index.html — search `269-2699`)
 - [ ] Real email (placeholder `hello@moderntiling.construction`, also in `assets/js/main.js`)
 - [ ] Confirm the "Free estimates / Fully insured / Reply within 1 business day" claims
 - [ ] Confirm the list of towns in "Areas served"
