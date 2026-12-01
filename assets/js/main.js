@@ -194,6 +194,13 @@
       return ok;
     };
 
+    // The email-app note only applies when there's no form service set up.
+    if (CONFIG.formEndpoint) {
+      $('[data-mail-note]', form)?.remove();
+    } else {
+      $('[data-submit]', form).textContent = 'Open email to send';
+    }
+
     $$('[data-next]', form).forEach((b) => b.addEventListener('click', () => { if (validate(step)) go(step + 1); }));
     $$('[data-back]', form).forEach((b) => b.addEventListener('click', () => go(step - 1)));
     $$('input[name="project"]', form).forEach((c) => c.addEventListener('change', () => { $('[data-error]', steps[0]).hidden = true; }));
@@ -219,7 +226,7 @@
 
       const submitBtn = form.querySelector('[type="submit"]');
       submitBtn.disabled = true;
-      submitBtn.textContent = 'Sending…';
+      submitBtn.textContent = CONFIG.formEndpoint ? 'Sending…' : 'Opening your email…';
 
       try {
         if (CONFIG.formEndpoint) {
@@ -237,12 +244,16 @@
         if (!CONFIG.formEndpoint) {
           $('h3', done).textContent = 'Almost done.';
           $('p', done).textContent = 'Your email app has opened with your request written out. Press send and Lincoln will reply within one business day.';
+          const alt = document.createElement('p');
+          alt.className = 'qform__alt';
+          alt.innerHTML = `Email app didn't open? Email <a href="mailto:${CONFIG.quoteEmail}">${CONFIG.quoteEmail}</a> or call <a href="tel:+12695550142">(269) 555-0142</a>.`;
+          done.appendChild(alt);
         }
         done.hidden = false;
         done.focus();
       } catch (err) {
         submitBtn.disabled = false;
-        submitBtn.textContent = 'Send quote request';
+        submitBtn.textContent = CONFIG.formEndpoint ? 'Send quote request' : 'Open email to send';
         const errEl = $('[data-error]', steps[2]);
         errEl.textContent = `The request didn't go through. Call or email us directly, or try again.`;
         errEl.hidden = false;
