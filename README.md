@@ -12,7 +12,7 @@ The preview lives at https://gebsierra.github.io/modern-tiling/
 - [ ] Real email (placeholder `hello@moderntiling.construction`, also in `assets/js/main.js`)
 - [ ] Confirm the "Free estimates / Fully insured / Reply within 1 business day" claims
 - [ ] Confirm the list of towns in "Areas served"
-- [ ] Replace gallery photos in `assets/img/gallery/` with Lincoln's own work (keep the `NN.jpg` 800px thumb + `NN-full.jpg` 1600px pair), then remove the example-photo asterisk note
+- [ ] Replace gallery photos in `assets/img/gallery/` with Lincon's own work (keep the `NN.jpg` 800px thumb + `NN-full.jpg` 1600px pair), then remove the example-photo asterisk note
 - [ ] Add real Google reviews (Reviews section is a placeholder)
 - [ ] Facebook / Instagram links in the footer
 - [ ] Quote form: create a free Formspree form and paste its URL into `formEndpoint` in `assets/js/main.js`.
