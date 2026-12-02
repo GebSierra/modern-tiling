@@ -8,7 +8,7 @@
     // quote requests by email automatically. Left empty, the form opens the
     // visitor's email app with the request already written out.
     formEndpoint: '',
-    quoteEmail: 'hello@moderntiling.construction',
+    quoteEmail: 'dellink2016@outlook.com',
   };
 
   const $ = (s, el = document) => el.querySelector(s);
@@ -123,7 +123,9 @@
     const thumb = $('img', btn);
     lbImg.src = btn.dataset.full;
     lbImg.alt = thumb.alt;
-    lbCap.textContent = thumb.alt;
+    lbCap.textContent = 'example' in vis[current].dataset
+      ? `${thumb.alt} (example photo, not our work)`
+      : thumb.alt;
     lbCount.textContent = `${current + 1} of ${vis.length}`;
     // Preload neighbours
     [1, -1].forEach((d) => {
@@ -246,7 +248,7 @@
           $('p', done).textContent = 'Your email app has opened with your request written out. Press send and Lincon will reply within one business day.';
           const alt = document.createElement('p');
           alt.className = 'qform__alt';
-          alt.innerHTML = `Email app didn't open? Email <a href="mailto:${CONFIG.quoteEmail}">${CONFIG.quoteEmail}</a> or call <a href="tel:+12692692699">(269) 269-2699</a>.`;
+          alt.innerHTML = `Email app didn't open? Email <a href="mailto:${CONFIG.quoteEmail}">${CONFIG.quoteEmail}</a> or call <a href="tel:+15743228207">(574) 322-8207</a>.`;
           done.appendChild(alt);
         }
         done.hidden = false;

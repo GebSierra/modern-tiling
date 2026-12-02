@@ -8,11 +8,10 @@ Settings → Pages → Source: "Deploy from a branch" → `main` / `/ (root)`.
 The preview lives at https://gebsierra.github.io/modern-tiling/
 
 ## Before launch (checklist)
-- [ ] Real phone number (placeholder is `(269) 269-2699`, used in index.html — search `269-2699`)
-- [ ] Real email (placeholder `hello@moderntiling.construction`, also in `assets/js/main.js`)
-- [ ] Confirm the "Free estimates / Fully insured / Reply within 1 business day" claims
+- [ ] Email is temporarily `dellink2016@outlook.com` (index.html + `assets/js/main.js`); swap if he gets a domain email
+- [ ] Confirm the "Free estimates" and "Reply within 1 business day" claims (NOT insured, so never claim insurance)
 - [ ] Confirm the list of towns in "Areas served"
-- [ ] Replace gallery photos in `assets/img/gallery/` with Lincon's own work (keep the `NN.jpg` 800px thumb + `NN-full.jpg` 1600px pair), then remove the example-photo asterisk note
+- [ ] Replace stock photos with Lincon's own work. Real photos live in `assets/img/work/`; stock filler lives in `assets/img/stock-examples/` and must keep its "Example" tag (`is-example` / `data-example`) while shown
 - [ ] Add real Google reviews (Reviews section is a placeholder)
 - [ ] Facebook / Instagram links in the footer
 - [ ] Quote form: create a free Formspree form and paste its URL into `formEndpoint` in `assets/js/main.js`.
@@ -25,4 +24,5 @@ When DNS for moderntiling.construction is ready, add a file named `CNAME` contai
 Don't add the CNAME file before DNS is set up, or the github.io preview link will redirect to a domain that doesn't resolve yet.
 
 ## Photo credits
-Placeholder photos are from Pexels (free to use) and only illustrate the kind of work Modern Tiling does.
+Photos in `assets/img/stock-examples/` are from Pexels (free to use) and only illustrate the kind of work Modern Tiling does.
+Photos in `assets/img/work/` are Modern Tiling's own jobs.
