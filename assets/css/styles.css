@@ -448,19 +448,10 @@ sup { line-height: 0; }
   .lightbox figure { padding-bottom: 6rem; }
 }
 
-/* ---------- Reviews ---------- */
-.reviews__inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
-.reviews__inner > div p { margin-top: 1rem; color: var(--stone); font-size: 1.125rem; }
-.review { background: #fff; border: 1px solid var(--grout); border-radius: var(--radius); padding: clamp(1.75rem, 3vw, 2.75rem); display: grid; gap: 1.25rem; }
-.review--placeholder { border-style: dashed; border-width: 2px; background: transparent; }
-.review__stars svg { width: 120px; height: 20px; color: var(--cobalt); }
-.review blockquote { font-size: clamp(1.15rem, 1.8vw, 1.4rem); line-height: 1.45; font-weight: 500; color: var(--stone); }
-.review figcaption { font-weight: 700; font-size: .95rem; color: var(--stone); }
-@media (max-width: 860px) { .reviews__inner { grid-template-columns: 1fr; } }
-
 /* ---------- Quote ---------- */
 .quote {
   background: var(--slate); color: var(--porcelain);
+  border-top: 1px solid var(--slate-3);
   padding-block: clamp(4.5rem, 10vw, 8rem);
   /* faint tile grid, the only texture on the page */
   background-image:

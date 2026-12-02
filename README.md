@@ -13,7 +13,7 @@ The preview lives at https://gebsierra.github.io/modern-tiling/
 - [ ] Confirm the list of towns in "Areas served"
 - [x] Gallery and service photos are Lincon's real work (6 photos). Two stock photos remain (intro + dark band), tagged "Example*".
 - [ ] Replace those last two stock photos with real ones when available. Real photos live in `assets/img/work/`; stock filler lives in `assets/img/stock-examples/` and must keep its "Example" tag (`is-example` / `data-example`) while shown
-- [ ] Add real Google reviews (Reviews section is a placeholder)
+- [ ] Reviews section removed for now; add it back once Lincon has real Google reviews (see git history for the markup/styles)
 - [ ] Facebook / Instagram links in the footer
 - [ ] Quote form: create a free Formspree form and paste its URL into `formEndpoint` in `assets/js/main.js`.
       Until then the form opens the visitor's email app with the request pre-written.
