@@ -9,10 +9,9 @@ The preview lives at https://gebsierra.github.io/modern-tiling/
 
 ## Before launch (checklist)
 - [ ] Email is temporarily `dellink2016@outlook.com` (index.html + `assets/js/main.js`); swap if he gets a domain email
-- [ ] Confirm the "Free estimates" and "Reply within 1 business day" claims (NOT insured, so never claim insurance)
+- [ ] Never claim insurance (he is not insured)
 - [ ] Confirm the list of towns in "Areas served"
-- [x] Gallery and service photos are Lincon's real work (6 photos). Two stock photos remain (intro + dark band), tagged "Example*".
-- [ ] Replace those last two stock photos with real ones when available. Real photos live in `assets/img/work/`; stock filler lives in `assets/img/stock-examples/` and must keep its "Example" tag (`is-example` / `data-example`) while shown
+- [x] Every photo on the site is Lincon's real work. No stock photos are shown (they're kept in `assets/img/stock-examples/`). Real photos live in `assets/img/work/`; stock filler lives in `assets/img/stock-examples/` and must keep its "Example" tag (`is-example` / `data-example`) while shown
 - [ ] Reviews section removed for now; add it back once Lincon has real Google reviews (see git history for the markup/styles)
 - [ ] Facebook / Instagram links in the footer
 - [ ] Quote form: create a free Formspree form and paste its URL into `formEndpoint` in `assets/js/main.js`.

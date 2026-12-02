@@ -4,8 +4,7 @@ Everything in this folder is a free stock photo from Pexels (pexels.com).
 None of it is Lincon's work. It's kept only as filler and for possible
 future use (backgrounds, section art, etc.).
 
-Currently shown on the site: `leveling.jpg` (intro) and `band.jpg` (dark band).
-The gallery photos here are no longer shown; kept for possible future use.
+None of these are shown on the site right now (as of Dec 2, 2026). Kept for possible future use.
 
 Rules:
 - Real job photos go in `assets/img/work/`, never in this folder.
