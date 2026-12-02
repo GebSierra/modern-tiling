@@ -16,6 +16,7 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -53,14 +54,9 @@
   <!-- Header -->
   <header class="header" data-header>
     <div class="wrap header__inner">
-      <a class="logo" href="#top" aria-label="Modern Tiling, home">
-        <svg class="logo__mark" viewBox="0 0 26 26" aria-hidden="true">
-          <rect x="0" y="0" width="12" height="12" rx="1.2" fill="currentColor"/>
-          <rect x="14" y="0" width="12" height="12" rx="1.2" class="logo__accent"/>
-          <rect x="0" y="14" width="12" height="12" rx="1.2" fill="currentColor"/>
-          <rect x="14" y="14" width="12" height="12" rx="1.2" fill="currentColor"/>
-        </svg>
-        <span class="logo__word">Modern<span>Tiling</span></span>
+      <a class="logo" href="#top" aria-label="Modern Tile, home">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <span class="logo__text" aria-hidden="true"></span>
       </a>
 
       <nav class="nav" aria-label="Main">
@@ -145,7 +141,7 @@
 
         <div class="services__grid">
           <article class="service">
-            <div class="service__media"><img class="service__img" src="assets/img/work/walk-in-shower-pebble.jpg" alt="Open walk-in shower with white textured wall tile, two niches and a black pebble floor" loading="lazy" width="450" height="600"></div>
+            <div class="service__media"><img class="service__img" src="assets/img/work/walk-in-shower-pebble-thumb.jpg" alt="Open walk-in shower with white textured wall tile, two niches and a black pebble floor" loading="lazy" width="800" height="1067"></div>
             <div class="service__body">
               <h3 class="service__title">Bathrooms &amp; showers</h3>
               <ul class="ticklist">
@@ -160,7 +156,7 @@
           </article>
 
           <article class="service">
-            <div class="service__media is-example"><img class="service__img" src="assets/img/stock-examples/svc-kitchen.jpg" alt="White kitchen with a black-and-white patterned tile backsplash" loading="lazy" width="1000" height="667"></div>
+            <div class="service__media"><img class="service__img" src="assets/img/work/kitchen-star-cross-backsplash-thumb.jpg" alt="Kitchen backsplash in a star-and-cross tile pattern behind a range hood" loading="lazy" width="800" height="1067" style="object-position: 50% 62%"></div>
             <div class="service__body">
               <h3 class="service__title">Kitchens &amp; living spaces</h3>
               <ul class="ticklist">
@@ -174,7 +170,7 @@
           </article>
 
           <article class="service">
-            <div class="service__media is-example"><img class="service__img" src="assets/img/stock-examples/svc-floor.jpg" alt="Large bathroom with polished marble-look floor tile and a freestanding tub" loading="lazy" width="1000" height="750"></div>
+            <div class="service__media"><img class="service__img" src="assets/img/work/floor-octagon-marble.jpg" alt="Marble octagon floor tile with black dot inserts running through a hallway" loading="lazy" width="382" height="512" style="object-position: 50% 70%"></div>
             <div class="service__body">
               <h3 class="service__title">Floors &amp; specialty</h3>
               <ul class="ticklist">
@@ -196,7 +192,7 @@
     </section>
 
     <!-- Band -->
-    <section class="band" aria-labelledby="band-title">
+    <section class="band is-example" aria-labelledby="band-title">
       <img class="band__img" src="assets/img/stock-examples/band.jpg" alt="" loading="lazy" width="2000" height="1428">
       <div class="wrap band__inner">
         <h2 class="display band__title" id="band-title">Good tile starts underneath.</h2>
@@ -239,41 +235,19 @@
     <!-- Gallery -->
     <section class="section gallery" id="work">
       <div class="wrap">
-        <header class="section-head section-head--split">
-          <div>
-            <h2 class="display">View our tile projects</h2>
-            <p>Tap any photo to see it larger.</p>
-          </div>
-          <div class="filters" role="group" aria-label="Filter projects">
-            <button class="filter is-active" data-filter="all" aria-pressed="true">All</button>
-            <button class="filter" data-filter="showers" aria-pressed="false">Showers</button>
-            <button class="filter" data-filter="bathrooms" aria-pressed="false">Bathrooms</button>
-            <button class="filter" data-filter="kitchens" aria-pressed="false">Kitchens</button>
-          </div>
+        <header class="section-head">
+          <h2 class="display">View our tile projects</h2>
+          <p>Recent jobs by Lincon. Tap any photo to see it larger.</p>
         </header>
 
-        <ul class="masonry" data-gallery>
-          <li class="is-tall" data-cat="bathrooms"><button data-full="assets/img/work/tub-surround-marble.jpg"><img src="assets/img/work/tub-surround-marble-thumb.jpg" alt="Tub surround in large marble-look tile with a tall recessed niche and brushed gold fixtures" loading="lazy" width="800" height="901"></button></li>
-          <li class="is-tall" data-cat="showers"><button data-full="assets/img/work/walk-in-shower-pebble.jpg"><img src="assets/img/work/walk-in-shower-pebble.jpg" alt="Open walk-in shower with white textured wall tile, two niches, dual shower heads and a black pebble floor" loading="lazy" width="450" height="600"></button></li>
-          <li class="is-wide" data-cat="showers" data-example><button data-full="assets/img/stock-examples/gallery/01-full.jpg"><img src="assets/img/stock-examples/gallery/01.jpg" alt="White marble-look shower with a double niche and matte black fixtures" loading="lazy" width="800" height="534"></button></li>
-          <li data-cat="showers" data-example><button data-full="assets/img/stock-examples/gallery/02-full.jpg"><img src="assets/img/stock-examples/gallery/02.jpg" alt="Travertine-look shower with a mosaic accent band and pebble floor" loading="lazy" width="800" height="534"></button></li>
-          <li data-cat="bathrooms" data-example><button data-full="assets/img/stock-examples/gallery/03-full.jpg"><img src="assets/img/stock-examples/gallery/03.jpg" alt="Bathroom with large-format warm marble tile on walls and floor" loading="lazy" width="800" height="800"></button></li>
-          <li class="is-tall" data-cat="kitchens" data-example><button data-full="assets/img/stock-examples/gallery/04-full.jpg"><img src="assets/img/stock-examples/gallery/04.jpg" alt="White herringbone tile backsplash behind a range hood" loading="lazy" width="800" height="1200"></button></li>
-          <li class="is-wide" data-cat="showers" data-example><button data-full="assets/img/stock-examples/gallery/05-full.jpg"><img src="assets/img/stock-examples/gallery/05.jpg" alt="Shower with a vertical dark mosaic stripe, pebble niche and pebble floor" loading="lazy" width="800" height="533"></button></li>
-          <li class="is-tall" data-cat="bathrooms" data-example><button data-full="assets/img/stock-examples/gallery/06-full.jpg"><img src="assets/img/stock-examples/gallery/06.jpg" alt="Powder room with dramatic black and gold marble-look wall tile" loading="lazy" width="800" height="1000"></button></li>
-          <li class="is-wide" data-cat="kitchens" data-example><button data-full="assets/img/stock-examples/gallery/07-full.jpg"><img src="assets/img/stock-examples/gallery/07.jpg" alt="Kitchen with a linear glass and stone mosaic backsplash" loading="lazy" width="800" height="534"></button></li>
-          <li data-cat="showers" data-example><button data-full="assets/img/stock-examples/gallery/08-full.jpg"><img src="assets/img/stock-examples/gallery/08.jpg" alt="Grey marble-look tile shower with a built-in bench and glass enclosure" loading="lazy" width="800" height="533"></button></li>
-          <li class="is-tall" data-cat="bathrooms" data-example><button data-full="assets/img/stock-examples/gallery/09-full.jpg"><img src="assets/img/stock-examples/gallery/09.jpg" alt="Primary bath with light stone floor tile, glass shower and soaking tub" loading="lazy" width="800" height="1067"></button></li>
-          <li data-cat="kitchens" data-example><button data-full="assets/img/stock-examples/gallery/10-full.jpg"><img src="assets/img/stock-examples/gallery/10.jpg" alt="White kitchen with glossy grey subway tile backsplash" loading="lazy" width="800" height="533"></button></li>
-          <li class="is-tall" data-cat="showers" data-example><button data-full="assets/img/stock-examples/gallery/11-full.jpg"><img src="assets/img/stock-examples/gallery/11.jpg" alt="Shower clad in dark marble-look mosaic with brushed bronze fixtures" loading="lazy" width="800" height="1200"></button></li>
-          <li data-cat="bathrooms" data-example><button data-full="assets/img/stock-examples/gallery/12-full.jpg"><img src="assets/img/stock-examples/gallery/12.jpg" alt="Black tiled bathroom with a glass shower and gold accent lighting" loading="lazy" width="800" height="611"></button></li>
-          <li class="is-tall" data-cat="kitchens" data-example><button data-full="assets/img/stock-examples/gallery/13-full.jpg"><img src="assets/img/stock-examples/gallery/13.jpg" alt="Minimal kitchen with a full-height marble slab-look backsplash" loading="lazy" width="800" height="1046"></button></li>
-          <li class="is-tall" data-cat="showers" data-example><button data-full="assets/img/stock-examples/gallery/14-full.jpg"><img src="assets/img/stock-examples/gallery/14.jpg" alt="Shower wall in aqua penny-round mosaic tile beside wood-look porcelain" loading="lazy" width="800" height="1224"></button></li>
-          <li class="is-wide" data-cat="bathrooms" data-example><button data-full="assets/img/stock-examples/gallery/15-full.jpg"><img src="assets/img/stock-examples/gallery/15.jpg" alt="Bright bathroom with marble-look walls and a wood-look tile floor" loading="lazy" width="800" height="534"></button></li>
-          <li data-cat="kitchens" data-example><button data-full="assets/img/stock-examples/gallery/16-full.jpg"><img src="assets/img/stock-examples/gallery/16.jpg" alt="Kitchen with a floral patterned tile backsplash and brass faucet" loading="lazy" width="800" height="532"></button></li>
+        <ul class="masonry masonry--work" data-gallery>
+          <li class="is-tall"><button data-full="assets/img/work/kitchen-star-cross-backsplash.jpg"><img src="assets/img/work/kitchen-star-cross-backsplash-thumb.jpg" alt="Kitchen backsplash in a star-and-cross tile pattern behind a range hood" loading="lazy" width="800" height="1067" style="object-position: 50% 65%"></button></li>
+          <li class="is-wide"><button data-full="assets/img/work/kitchen-herringbone-wall.jpg"><img src="assets/img/work/kitchen-herringbone-wall.jpg" alt="Kitchen wall in grey herringbone tile around a window, with open corner shelves" loading="lazy" width="512" height="382"></button></li>
+          <li class="is-tall"><button data-full="assets/img/work/walk-in-shower-pebble.jpg"><img src="assets/img/work/walk-in-shower-pebble-thumb.jpg" alt="Open walk-in shower with white textured wall tile, two niches, dual shower heads and a black pebble floor" loading="lazy" width="800" height="1067"></button></li>
+          <li class="is-tall"><button data-full="assets/img/work/tub-surround-marble.jpg"><img src="assets/img/work/tub-surround-marble-thumb.jpg" alt="Tub surround in large marble-look tile with a tall recessed niche and brushed gold fixtures" loading="lazy" width="800" height="901"></button></li>
+          <li class="is-tall"><button data-full="assets/img/work/fireplace-dark-large-format.jpg"><img src="assets/img/work/fireplace-dark-large-format.jpg" alt="Floor-to-ceiling fireplace surround in dark large-format tile" loading="lazy" width="382" height="512"></button></li>
+          <li class="is-wide"><button data-full="assets/img/work/floor-octagon-marble.jpg"><img src="assets/img/work/floor-octagon-marble.jpg" alt="Marble octagon floor tile with black dot inserts running through a hallway" loading="lazy" width="382" height="512" style="object-position: 50% 72%"></button></li>
         </ul>
-
-        <p class="example-note" id="example-note">* Images marked "Example" are an example of the kind of work done. These are not images taken from our company's work, but are an example of the kind of work we do.</p>
 
         <div class="center">
           <a class="btn btn--primary" href="#quote">Start your project<span class="btn__tile" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h9M8.5 4l4 4-4 4"/></svg></span></a>
@@ -430,15 +404,7 @@
     <div class="wrap">
       <div class="footer__grid">
         <div class="footer__brand">
-          <a class="logo logo--light" href="#top" aria-label="Modern Tiling, back to top">
-            <svg class="logo__mark" viewBox="0 0 26 26" aria-hidden="true">
-              <rect x="0" y="0" width="12" height="12" rx="1.2" fill="currentColor"/>
-              <rect x="14" y="0" width="12" height="12" rx="1.2" class="logo__accent"/>
-              <rect x="0" y="14" width="12" height="12" rx="1.2" fill="currentColor"/>
-              <rect x="14" y="14" width="12" height="12" rx="1.2" fill="currentColor"/>
-            </svg>
-            <span class="logo__word">Modern<span>Tiling</span></span>
-          </a>
+          <a class="logo-full" href="#top" aria-label="Modern Tile, back to top"></a>
           <p>Custom tile installation for homes in Southwest Michigan and Northern Indiana.</p>
         </div>
         <div>
@@ -466,7 +432,9 @@
           </ul>
         </div>
       </div>
-      <p class="footer__word" aria-hidden="true">Modern Tiling</p>
+      <p class="example-note" id="example-note">* Images marked "Example" are an example of the kind of work done. These are not images taken from our company's work, but are an example of the kind of work we do.</p>
+      <div class="footer__mark" aria-hidden="true"></div>
+      
       <div class="footer__base">
         <p>&copy; <span data-year>2026</span> Modern Tiling. All rights reserved.</p>
         <p>moderntiling.construction</p>
